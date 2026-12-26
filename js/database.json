@@ -5846,7 +5846,7 @@
           "manual_titulo": null,
           "manual_capa": null,
           "manual_episodios": null,
-          "manual_status": null
+          "manual_status": "Finalizado"
         },
         {
           "id": 164,
@@ -5919,7 +5919,8 @@
           "manual_titulo": null,
           "manual_capa": null,
           "manual_episodios": null,
-          "manual_status": null
+          "manual_status": "Incompleto"
+
         },
         {
           "id": 166,
@@ -5951,7 +5952,7 @@
           "manual_titulo": null,
           "manual_capa": null,
           "manual_episodios": null,
-          "manual_status": null
+          "manual_status": "Incompleto"
         },
         {
           "id": 167,
@@ -5984,7 +5985,7 @@
           "manual_titulo": null,
           "manual_capa": null,
           "manual_episodios": null,
-          "manual_status": null
+          "manual_status": "Incompleto"
         },
         {
           "id": 168,
@@ -6017,7 +6018,7 @@
           "manual_titulo": null,
           "manual_capa": null,
           "manual_episodios": null,
-          "manual_status": null
+          "manual_status": "Incompleto"
         },
         {
           "id": 169,
@@ -6053,13 +6054,14 @@
           "manual_titulo": null,
           "manual_capa": null,
           "manual_episodios": null,
-          "manual_status": null
+          "manual_status": "Incompleto"
         },
         {
           "id": 170,
           "titulo_referencia": "Masamune-kun's Revenge",
           "id_anilist": [
-            21857
+            21857,
+            146953
           ],
           "dublagem": "não dublado",
           "filmes": 0,
@@ -6085,7 +6087,7 @@
           "manual_titulo": null,
           "manual_capa": null,
           "manual_episodios": null,
-          "manual_status": null
+          "manual_status": "Finalizado"
         },
         {
           "id": 171,
@@ -6122,9 +6124,7 @@
           "manual_titulo": null,
           "manual_capa": null,
           "manual_episodios": null,
-          "manual_status": null
-
-
+          "manual_status": "Incompleto"
     },
     {
       "id": 210,
