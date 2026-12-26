@@ -24,7 +24,7 @@
       "ordem": null,
       "data_lancamento": "01/09/2024",
       "estudio": [
-        "PINE JAM"
+        "Pine Jam"
       ],
       "classificacao_indicativa": "Livre",
       "manual_titulo": null,
@@ -88,7 +88,7 @@
       "estudio": [
         "A-1 Pictures"
       ],
-      "classificacao_indicativa": "16",
+      "classificacao_indicativa": 16,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -124,7 +124,7 @@
       "estudio": [
         "J.C.Staff"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -166,7 +166,7 @@
       "estudio": [
         "J.C.Staff"
       ],
-      "classificacao_indicativa": "16",
+      "classificacao_indicativa": 16,
       "manual_titulo": "A Certain Scientific Accelerator",
       "manual_capa": "imagens_manuais/A Certain Scientific Accelerator.jpg",
       "manual_episodios": 12,
@@ -297,7 +297,7 @@
       "estudio": [
         "Felix Film"
       ],
-      "classificacao_indicativa": "10",
+      "classificacao_indicativa": 10,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -328,7 +328,7 @@
       "estudio": [
         "Diomedéa"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -361,7 +361,7 @@
       "estudio": [
         "White Fox"
       ],
-      "classificacao_indicativa": "18",
+      "classificacao_indicativa": 18,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -391,7 +391,7 @@
       "ordem": null,
       "data_lancamento": "04/04/2017",
       "estudio": [
-        "Lidenfilms"
+        "LIDENFILMS"
       ],
       "classificacao_indicativa": 14,
       "manual_titulo": null,
@@ -426,7 +426,7 @@
       "estudio": [
         "TMS Entertainment"
       ],
-      "classificacao_indicativa": "16",
+      "classificacao_indicativa": 16,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -455,7 +455,7 @@
       "estudio": [
         "Kyoto Animation"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -485,7 +485,7 @@
       "estudio": [
         "Brain's Base"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -518,7 +518,7 @@
       "estudio": [
         "Project No.9"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -552,7 +552,7 @@
       "estudio": [
         "P.A. Works"
       ],
-      "classificacao_indicativa": "16",
+      "classificacao_indicativa": 16,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -583,7 +583,7 @@
       "estudio": [
         "J.C.Staff"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -610,7 +610,7 @@
       "estudio": [
         "Doga Kobo"
       ],
-      "classificacao_indicativa": "12",
+      "classificacao_indicativa": 12,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -640,7 +640,7 @@
       "estudio": [
         "Maho Film"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -660,6 +660,7 @@
         "comédia",
         "romance",
         "ecchi",
+        "criminal",
         "comédia romântica",
         "mistério"
       ],
@@ -673,7 +674,7 @@
       "estudio": [
         "J.C.Staff"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -708,9 +709,9 @@
       "data_lancamento": "08/07/2019",
       "estudio": [
         "asread.",
-        "studio MOTHER"
+        "Studio MOTHER"
       ],
-      "classificacao_indicativa": "16",
+      "classificacao_indicativa": 16,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -727,7 +728,6 @@
       "generos": [
         "ação",
         "escolar",
-        "comédia",
         "comédia",
         "ecchi",
         "harém"
@@ -779,7 +779,7 @@
       "estudio": [
         "Lerche"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -817,9 +817,10 @@
       "ordem": null,
       "data_lancamento": "07/04/2013",
       "estudio": [
-        "Wit Studio, MAPPA"
+        "WIT Studio",
+        "MAPPA"
       ],
-      "classificacao_indicativa": "18",
+      "classificacao_indicativa": 18,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -866,9 +867,10 @@
       },
       "data_lancamento": "09/01/2001",
       "estudio": [
-        "TMS Entertainment, Netflix Animation"
+        "TMS Entertainment",
+        "Netflix Animation"
       ],
-      "classificacao_indicativa": "18",
+      "classificacao_indicativa": 18,
       "manual_titulo": "Baki",
       "manual_capa": "imagens_manuais/Baki.jpg",
       "manual_episodios": null,
@@ -967,7 +969,7 @@
       "estudio": [
         "Orange"
       ],
-      "classificacao_indicativa": "18",
+      "classificacao_indicativa": 18,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -1002,7 +1004,7 @@
         "Pierrot",
         "Pierrot Plus"
       ],
-      "classificacao_indicativa": "12",
+      "classificacao_indicativa": 12,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -1053,12 +1055,13 @@
       },
       "data_lancamento": "07/10/1997",
       "estudio": [
-        "OLM, GEMBA"
+        "OLM",
+        "GEMBA"
       ],
-      "classificacao_indicativa": "18",
+      "classificacao_indicativa": 18,
       "manual_titulo": null,
       "manual_capa": null,
-      "manual_episodios": "49",
+      "manual_episodios": 49,
       "manual_status": "Incompleto"
     },
     {
@@ -1150,7 +1153,7 @@
       "estudio": [
         "Gonzo"
       ],
-      "classificacao_indicativa": "16",
+      "classificacao_indicativa": 16,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -1187,7 +1190,7 @@
       "estudio": [
         "Pierrot"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -1229,7 +1232,7 @@
       "estudio": [
         "Pierrot"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -1244,9 +1247,9 @@
       ],
       "dublagem": "dublado",
       "filmes": 0,
-      "generos": ["fantasia moderna",
+      "generos": [
+        "fantasia moderna",
         "sobrenatural",
-        
         "ação",
         "paranormal",
         "sci-fi",
@@ -1264,7 +1267,7 @@
       "ordem": null,
       "data_lancamento": "04/04/2015",
       "estudio": [
-        "BONES"
+        "Bones"
       ],
       "classificacao_indicativa": 16,
       "manual_titulo": null,
@@ -1299,7 +1302,7 @@
       "estudio": [
         "Brain's Base"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -1323,8 +1326,7 @@
         "ação",
         "sobrenatural",
         "comédia",
-        "ecchi",
-        "shounen"
+        "ecchi"
       ],
       "sinopse": "Rin era apenas um garoto comum que foi criado por um padre e se tornou um jovem gentil, mas violento. Porém, seu mundo vira de ponta-cabeça quando ele descobre a existência de demônios e que ele, inclusive, é o próprio filho de Satã. Recusando-se a obedecer ao seu pai de sangue, Rin decide treinar para se tornar um exorcista forte o suficiente pra cobrar a pensão.",
       "recomendacao": "Média prioridade",
@@ -1347,7 +1349,7 @@
         "A-1 Pictures",
         "Studio VOLN"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -1377,7 +1379,7 @@
       "estudio": [
         "8bit"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": "Blue Lock",
       "manual_capa": null,
       "manual_episodios": null,
@@ -1407,7 +1409,7 @@
       "estudio": [
         "Seven Arcs"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -1428,6 +1430,7 @@
         "drama",
         "mistério",
         "comédia",
+        "criminal",
         "sci-fi"
       ],
       "sinopse": "Em um mundo onde humanos e furries se encontram em constante conflito, Michiru era apenas uma jovem humana que misteriosamente acaba se tornando um guaxinim humanoide. Agora ela se refugia em Anima City, uma cidade onde furries se escondem, e lá, junto de um lobo humanoide, busca a verdade enquanto tenta se adaptar à sua nova vida.",
@@ -1440,7 +1443,7 @@
       "estudio": [
         "Trigger"
       ],
-      "classificacao_indicativa": "12",
+      "classificacao_indicativa": 12,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -1558,6 +1561,7 @@
       "dublagem": "dublado",
       "filmes": 1,
       "generos": [
+        "criminal",
         "sobrenatural",
         "ação",
         "super poderes",
@@ -1641,7 +1645,7 @@
       "manual_episodios": null,
       "manual_status": "Incompleto"
     },
-{
+    {
       "id": 49,
       "titulo_referencia": "Carnival Phantasm",
       "id_anilist": [
@@ -1910,7 +1914,7 @@
         "drama",
         "comédia"
       ],
-      "sinopse": "Ikki é o aluno de mais baixo rank em uma escola de cavaleiros mágicos e que, por acaso, acaba irritando uma estudante de alto nível que também é uma princesa. Agora, sem escolha, Ikki é forçado a participar de um duelo contra a garota e, para apimentar a disputa, ela propõe apostar suas alforrias, sendo o vencedor o novo “mestre” do perdedor, e bom... acho que vocês já sabem quem ganha.",
+      "sinopse": "Ikki é o aluno de mais baixo rank em uma escola de cavaleiros mágicos que, por acaso, acaba irritando uma estudante de alto nível que também é uma princesa. Agora, sem escolha, Ikki é forçado a participar de um duelo contra a garota e, para apimentar a disputa, ela propõe apostar suas alforrias, sendo o vencedor o novo “mestre” do perdedor, e bom... acho que vocês já sabem quem ganha.",
       "recomendacao": "Baixa prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -2090,6 +2094,7 @@
       "generos": [
         "sci-fi",
         "ação",
+        "criminal",
         "drama",
         "aventura"
       ],
@@ -2223,6 +2228,7 @@
       "generos": [
         "jogos mortais",
         "jogos mentais",
+        "criminal",
         "drama",
         "violência",
         "mistério",
@@ -2230,11 +2236,11 @@
         "tensão",
         "sci-fi"
       ],
-      "sinopse": "A Ultimate Academy é uma escola peculiar que reúne os maiores prodígios de diferentes nichos, independentemente de qual seja (e acredite quando eu digo QUALQUER um). E entre esses gênios, Naegi é o “Ultimate sortudo” que misteriosamente acaba acordando dentro de sua escola, e logo ele percebe que há algo de muito errado acontecendo. Explorando mais um lugar, Naegi encontra outros 15 alunos que estão tão perdidos quanto ele, isso até “ELE” aparecer: um bizarro urso de pelúcia alto chamado Monokuma, que explica que todos ali reunidos estão em cativeiro e que, para escapar, terão que participar de um pequeno joguinho: “Para alguém escapar, essa pessoa terá que cometer um ASSASSINATO, e se o assassino não for expulso na reunião, todos morrem e ele poderá escapar. Mas se ele for descoberto, ele sofrerá uma brutal execução.”",
+      "sinopse": "A Ultimate Academy é uma escola peculiar que reúne os maiores prodígios de diferentes nichos, independentemente de qual seja (e acredite quando eu digo QUALQUER um). E entre esses gênios, Naegi é o “Ultimate sortudo” que misteriosamente acaba acordando dentro de sua escola, e logo ele percebe que há algo de muito errado acontecendo. Explorando mais o lugar, Naegi encontra outros 15 alunos que estão tão perdidos quanto ele, isso até “ELE” aparecer: um bizarro urso de pelúcia alto chamado Monokuma, que explica que todos ali reunidos estão em cativeiro e que, para escapar, terão que participar de um pequeno joguinho: “Para alguém escapar, essa pessoa terá que cometer um ASSASSINATO, e se o assassino não for expulso na reunião, todos morrem e ele poderá escapar. Mas se ele for descoberto, ele sofrerá uma brutal execução.”",
       "recomendacao": "Alta prioridade",
       "onde_ver": [
         "Crunchyroll",
-        "Youtube"
+        "YouTube"
       ],
       "ordem": {
         "conselho": "Presta atenção: algumas partes da lore de Danganronpa se encontram exclusivamente nos jogos, então você terá que ou jogá-los, ou ver gameplay. E, se você for ver o anime, veja pela Crunchyroll, que ordena as 3 temporadas de forma organizada. Sendo assim, a ordem é: Danganronpa: Trigger Happy Havoc (jogo ou anime); Danganronpa 2: Goodbye Despair (jogo); Danganronpa 3: Despair Arc (anime); Danganronpa 3: Future Arc (anime); Danganronpa 3: Hope Arc (anime); Danganronpa V3: Killing Harmony (jogo); Danganronpa 2.5 Nagito Komaeda Sekai no Hakaimoto. Esses são os que têm anime:",
@@ -2535,6 +2541,7 @@
       "generos": [
         "jogos mentais",
         "sobrenatural",
+        "criminal",
         "mistério",
         "drama"
       ],
@@ -2579,7 +2586,7 @@
       "estudio": [
         "Trigger"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -3022,6 +3029,7 @@
       "generos": [
         "viagem no tempo",
         "mistério",
+        "criminal",
         "drama",
         "escolar",
         "sobrenatural"
@@ -3478,7 +3486,7 @@
       "manual_episodios": 26,
       "manual_status": "Finalizado"
     },
-{
+    {
       "id": 96,
       "titulo_referencia": "Fire Force",
       "id_anilist": [
@@ -3508,13 +3516,14 @@
       "onde_ver": [
         "Crunchyroll"
       ],
-       "ordem": {
+      "ordem": {
         "conselho": "Na verdade, essa série é 100% independente, mas, só por curiosidade, saiba que esse é um prólogo de Soul Eater, então... eu achei mais legal ver nessa ordem:",
-        "sequencia": [        3588,105310,
-        114236,
-        149118,
-        179062
-
+        "sequencia": [
+          3588,
+          105310,
+          114236,
+          149118,
+          179062
         ]
       },
       "data_lancamento": "06/07/2019",
@@ -3559,7 +3568,7 @@
       "estudio": [
         "J.C.Staff"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -3627,16 +3636,14 @@
       ],
       "sinopse": "Mithril é uma organização militar secreta que protege o mundo de ameaças terroristas e de torcidas organizadas. Para isso, eles recrutam jovens soldados altamente treinados e os enviam em missões perigosas ao redor do mundo. Um desses soldados é Sousuke, que é enviado para proteger Kaname, uma estudante do ensino médio que possui uma misteriosa habilidade de extremo valor e que nem ela sabe que tem. Sousuke deve se infiltrar na escola de Kaname e protegê-la de qualquer ameaça enquanto enfrenta o maior terror de qualquer adolescente: se adaptar e sobreviver ao ensino médio.",
       "recomendacao": "Média prioridade",
-      "onde_ver": [
-  
-      ],
-       "ordem": {
+      "onde_ver": [],
+      "ordem": {
         "conselho": "Esse anime possui 4 temporadas, sendo 3 sérias e de ação e UMA de comédia. A única que possui dublagem é a 2ª temporada (a de comédia):",
         "sequencia": [
-                  71,
-        72,
-        73,
-        21451
+          71,
+          72,
+          73,
+          21451
         ]
       },
       "data_lancamento": "08/01/2002",
@@ -3677,9 +3684,7 @@
       ],
       "sinopse": "Misteriosamente, após ser transportado para outro mundo, Mo Fan se encontra em um mundo beeem similar ao de onde veio, onde sua vida continua pobre e miserável, com um pequeno diferencial de que aquele mundo possui magos, magia e magos que soltam magias. Chegando à sua nova escola, Mo Fan descobre que todos possuem um certo nível de compatibilidade mágica, e que eles têm que descobrir isso ao alisar uma bola mágica. Quando chega sua vez, a turma acaba se distraindo com um aluno de outra turma com um poder muito raro e, enquanto isso, nosso protagonista tira um poder mais raro ainda. Agora, Mo Fan desenvolve o objetivo de se tornar um mago bem-sucedido para sair da miséria enquanto descobre os mistérios por trás de seu isekai.",
       "recomendacao": "Chinês",
-      "onde_ver": [
-        
-      ],
+      "onde_ver": [],
       "ordem": null,
       "data_lancamento": "01/09/2016",
       "estudio": [
@@ -3823,7 +3828,7 @@
       "estudio": [
         "Pine Jam"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -3898,21 +3903,21 @@
       "onde_ver": [
         "Crunchyroll"
       ],
-       "ordem": {
+      "ordem": {
         "conselho": "Seguinte, esse daqui tem MUIIITO filler, então, se você quiser uma experiência otimizada, eu recomendo que você siga esse guia para os episódios: https://ovicio.com.br/guia-como-assistir-gintama-em-ordem-cronologica-sem-fillers/",
-        "sequencia": [        918,
-        7472,
-        9969,
-        15417,
-        15335,
-        20996,
-        97889,
-        99714,
-        100784,
-        101925,
-        126819,
-        114129
-
+        "sequencia": [
+          918,
+          7472,
+          9969,
+          15417,
+          15335,
+          20996,
+          97889,
+          99714,
+          100784,
+          101925,
+          126819,
+          114129
         ]
       },
       "data_lancamento": "04/04/2006",
@@ -3941,7 +3946,6 @@
         "ecchi",
         "romance",
         "drama"
-
       ],
       "sinopse": "Repentinamente, Shuuichi recebe um misterioso poder capaz de transformá-lo em uma espécie de fantasia de mascote superpoderosa. E, a fim de manter esse segredo, ele opta por esconder isso o máximo possível. Isso até que Claire Aoki, uma garota que tinha acabado de ser salva pelo mascote, descubra a identidade do rapaz e ameace expô-lo caso ele não a ajude. Agora, ambos buscam descobrir a verdade por trás do desaparecimento da irmã de Claire e da origem dos poderes de Shuuichi.",
       "recomendacao": "Média prioridade",
@@ -4065,7 +4069,8 @@
       "dublagem": "dublado",
       "filmes": 0,
       "generos": [
-                "jogos mentais",
+        "jogos mentais",
+        "criminal",
         "aventura",
         "ação",
         "comédia",
@@ -4080,7 +4085,7 @@
       "ordem": null,
       "data_lancamento": "02/06/2020",
       "estudio": [
-        "Wit Studio"
+        "WIT Studio"
       ],
       "classificacao_indicativa": 16,
       "manual_titulo": null,
@@ -4136,27 +4141,27 @@
         "mecha",
         "aventura",
         "ação",
-        "comédia","distopia",
+        "comédia",
+        "distopia",
         "drama",
         "ecchi",
         "paranormal",
         "romance",
-    "sci-fi",
-    "shounen",
-    "super poderes"
-        ]
-      ,
-    "sinopse": "Em um mundo onde a humanidade só conhece a escuridão e a sujeira do subsolo, Simon é apenas um jovem minerador talentoso e sem ambições que vive sendo atormentado por seu colega Kamina, que possui a ambição de subir até a superfície e conquistar sua liberdade. Porém, tudo muda quando Simon acaba encontrando um pequeno mecha soterrado e, subitamente, tem sua vila invadida por uma fera gigante, situação na qual ele é forçado a usar seu novo brinquedo para proteger sua casa e seus amigos. Agora, líderes da tropa de resistência, Simon e Kamina se unem aos rebeldes para tomar a Terra de volta das mãos das bestas humanoides, usando seus mechas roubados e sua determinação espiral.",
+        "sci-fi",
+        "shounen",
+        "super poderes"
+      ],
+      "sinopse": "Em um mundo onde a humanidade só conhece a escuridão e a sujeira do subsolo, Simon é apenas um jovem minerador talentoso e sem ambições que vive sendo atormentado por seu colega Kamina, que possui a ambição de subir até a superfície e conquistar sua liberdade. Porém, tudo muda quando Simon acaba encontrando um pequeno mecha soterrado e, subitamente, tem sua vila invadida por uma fera gigante, situação na qual ele é forçado a usar seu novo brinquedo para proteger sua casa e seus amigos. Agora, líderes da tropa de resistência, Simon e Kamina se unem aos rebeldes para tomar a Terra de volta das mãos das bestas humanoides, usando seus mechas roubados e sua determinação espiral.",
       "recomendacao": "Alta prioridade",
       "onde_ver": [
         "Netflix"
       ],
-       "ordem": {
+      "ordem": {
         "conselho": "Bom, aqui você possui 3 opções: ver o anime, ver os 2 filmes (remake do anime) ou ver tudo. Eu recomendo a última opção, mas aí vai da sua disposição:",
         "sequencia": [
-                  2001,
-        4107,
-        4565
+          2001,
+          4107,
+          4565
         ]
       },
       "data_lancamento": "01/04/2007",
@@ -4190,7 +4195,7 @@
       "sinopse": "Ippo é um bom e pacato estudante do ensino médio, sem muitas ambições e sempre ajudando sua mãe a administrar sua loja de pescaria. Infelizmente, sua honestidade e gentileza acabam por torná-lo um alvo perfeito de bullying escolar, o que torna a vida do rapaz ainda mais difícil. Porém, tudo muda quando um misterioso homem aparece, salva Ippo dos valentões e mostra ao jovem o potencial que o boxe pode despertar em uma pessoa. Intrigado e inspirado, Ippo decide dar uma chance ao esporte enquanto descobre uma nova ambição e um talento inigualável para descer vagabundo na porrada.",
       "recomendacao": "Alta prioridade",
       "onde_ver": [
-        "Netflix" 
+        "Netflix"
       ],
       "ordem": null,
       "data_lancamento": "04/10/2000",
@@ -4222,11 +4227,11 @@
       "onde_ver": [
         "Crunchyroll"
       ],
-       "ordem": {
+      "ordem": {
         "conselho": "A obra em si é um prequel de Barakamon, mas ambas são perfeitamente independentes:",
         "sequencia": [
-                  21626,
-        20722
+          21626,
+          20722
         ]
       },
       "data_lancamento": "08/07/2016",
@@ -4263,7 +4268,7 @@
       "estudio": [
         "LIDENFILMS"
       ],
-      "classificacao_indicativa": "10",
+      "classificacao_indicativa": 10,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -4290,7 +4295,7 @@
       "ordem": null,
       "data_lancamento": "08/04/2016",
       "estudio": [
-        "Deen"
+        "Studio Deen"
       ],
       "classificacao_indicativa": 14,
       "manual_titulo": null,
@@ -4349,7 +4354,7 @@
         "ecchi",
         "romance",
         "comédia romântica",
-        "hárem",
+        "harém",
         "escolar",
         "mistério",
         "meia-irmã é incesto?"
@@ -4457,7 +4462,8 @@
         "distopia",
         "ação",
         "romance",
-        "violência","tensão"
+        "violência",
+        "tensão"
       ],
       "sinopse": "O quão sensual pode ser um apocalipse zumbi? A história acompanha a trajetória de um grupo de estudantes sobreviventes que parecem mais afligidos por triângulos amorosos do que pelos zumbis em si.",
       "recomendacao": "Baixa prioridade",
@@ -4481,7 +4487,6 @@
       "id_anilist": [
         124080,
         163132
-
       ],
       "dublagem": "dublado",
       "filmes": 0,
@@ -4492,7 +4497,6 @@
         "fofo",
         "comédia",
         "comédia romântica"
-
       ],
       "sinopse": "Hori é uma estudante de alto prestígio, sendo conhecida por seu carisma, inteligência e beleza. Só que, por trás disso, Hori esconde um lado caseiro e “rústico” que ela tem vergonha de mostrar aos amigos. Porém, seu segredo é comprometido assim que seu irmãozinho acaba levando um misterioso rapaz cheio de tatuagens e piercings que revela ser, na verdade, o colega quieto e reservado de Hori: Miyamura. Parece que não era só a garota que escondia um lado selvagem.",
       "recomendacao": "Alta prioridade",
@@ -4603,11 +4607,15 @@
       ],
       "ordem": {
         "conselho": "Aqui você tem duas opções: a versão original de 1999, ou a versão remake mais atual de 2011. Eu recomendo a segunda, que é mais completa:",
-        "sequencia": [136, 11061]
+        "sequencia": [
+          136,
+          11061
+        ]
       },
       "data_lancamento": "02/10/2011",
       "estudio": [
-        "Nippon Animation, Madhouse"
+        "Nippon Animation",
+        "Madhouse"
       ],
       "classificacao_indicativa": 14,
       "manual_titulo": "Hunter X Hunter",
@@ -4728,7 +4736,7 @@
         "slice of life",
         "fofo"
       ],
-      "sinopse": "Enquanto fugia de agiotas, Charlotte acaba na porta de Allen, um feiticeiro tão poderoso que carrega o título de lorde demônio. Allen então ajuda a jovem e acaba se solidarizando com ela depois de ouvir sua trágica história de vida. Agora, depois de contratá-la como empregada, cabe ao lorde demônio ensinar à garota sobre as coisas boas da vida.",
+      "sinopse": "Enquanto fugia de agiotas, Charlotte acaba na porta de Allen, um feiticeiro tão poderoso que carrega o título de lorde demônio. Allen então ajuda a jovem e acaba se solidarizando com ela depois de ouvir sua trágica história de vida. Agora, depois de contratá-la como empregada, cabe ao lorde demônio ensinar à garota as coisas boas da vida.",
       "recomendacao": "Baixa prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -4840,7 +4848,7 @@
       "estudio": [
         "Maho Film"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -4872,13 +4880,13 @@
       "estudio": [
         "ENGI"
       ],
-      "classificacao_indicativa": "12",
+      "classificacao_indicativa": 12,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
       "manual_status": "Incompleto"
     },
-{
+    {
       "id": 135,
       "titulo_referencia": "In Another World With My Smartphone",
       "id_anilist": [
@@ -4889,7 +4897,7 @@
       "filmes": 0,
       "generos": [
         "isekai",
-        "harem",
+        "harém",
         "ação",
         "comédia",
         "comédia romântica",
@@ -4925,7 +4933,6 @@
         "sobrenatural",
         "mistério",
         "romance",
-        "sobrenatural",
         "comédia",
         "drama",
         "violência",
@@ -4948,7 +4955,7 @@
       "manual_episodios": null,
       "manual_status": "Incompleto"
     },
-{
+    {
       "id": 137,
       "titulo_referencia": "Interviews with Monster Girls",
       "id_anilist": [
@@ -4976,7 +4983,7 @@
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
-      "manual_status": "Incompleto"  
+      "manual_status": "Incompleto"
     },
     {
       "id": 138,
@@ -4990,7 +4997,7 @@
       ],
       "dublagem": "dublagem incompleta",
       "filmes": 1,
-      "generos": [  
+      "generos": [
         "fantasia",
         "aventura",
         "ação",
@@ -4998,7 +5005,7 @@
         "romance",
         "drama",
         "ecchi",
-        "harem"
+        "harém"
       ],
       "sinopse": "Orario é uma cidade que reúne aventureiros do mundo todo que sonham em acumular riquezas explorando a dungeon. E, para auxiliar esses corajosos aventureiros, os deuses do Olimpo desceram à Terra para formar guildas e patrocinar seus filhos para que, assim, eles possam triunfar sobre o mal. Só que nem todas essas guildas possuem essa... grandeza. Bell Cranel é o único filho da deusa Hestia, um corajoso e promissor aventureiro que sonha em se tornar um herói como nos contos de fadas. Porém, seu sonho é ofuscado por Ais Wallenstein, uma lendária aventureira rank S, e a nova paixão de Bell. E, para a surpresa de sua deusa ciumenta, parece que esse amor pode acabar ajudando o desenvolvimento de Bell, tipo, literalmente.",
       "recomendacao": "Média prioridade",
@@ -5064,7 +5071,7 @@
         "slice of life",
         "sobrenatural"
       ],
-      "sinopse": "Nobu é um misterioso buteco japonês que serve deliciosos pratos e bebidas para qualquer um que se considere cliente. E quando eu digo “qualquer um”, eu me refiro até a pessoas de um mundo paralelo. Junto de sua adorável garçonete Shinobu, Nobuyuki busca sempre servir o prato certo para seus clientes antiquados, atraindo, assim, fama entre pessoas de todas as classes que buscam experimentar os pratos inovadores de Nobu.",
+      "sinopse": "Nobu é um misterioso boteco japonês que serve deliciosos pratos e bebidas para qualquer um que se considere cliente. E quando eu digo “qualquer um”, eu me refiro até a pessoas de um mundo paralelo. Junto de sua adorável garçonete Shinobu, Nobuyuki busca sempre servir o prato certo para seus clientes antiquados, atraindo, assim, fama entre pessoas de todas as classes que buscam experimentar os pratos inovadores de Nobu.",
       "recomendacao": "Média prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -5127,7 +5134,6 @@
         "romance",
         "comédia",
         "ecchi"
-        
       ],
       "sinopse": "“Setsuna” é um homem completamente desprovido de memórias ou roupas que acaba acordando na praia de uma ilha chamada Urashima. Lá, ele começa a se lembrar brevemente de seu objetivo: ele é um viajante no tempo que está tentando salvar uma garota. E, para isso, ele terá que investigar os mistérios daquela ilha enquanto tenta se lembrar de seu passado (no caso, futuro). No processo, ele acaba se envolvendo com uma garota chamada Rinne, que desperta alguns sentimentos estranhos em Setsuna, que logo assume que ela é a garota a ser salva. Não só isso, mas ele também vai conhecendo outros habitantes e descobre segredos cabulosos envolvendo experimentos e viagem no tempo.",
       "recomendacao": "Média prioridade",
@@ -5181,7 +5187,8 @@
       "id_anilist": [
         20474,
         14719,
-        20799,21450,
+        20799,
+        21450,
         102883,
         131942,
         146722,
@@ -5241,7 +5248,7 @@
         "super poderes",
         "shounen"
       ],
-      "sinopse": "Após receber a triste notícia de que seu avô não tankou e foi de vasco, Yuji bate o recorde de ansiedade ao descobrir que, paralelamente a essa situação, seus amigos corriam perigo por brincar de Charlie Charlie com o literal dedo do capeta. Sem escolha, Yuji corre até seus amigos e descobre em primeira mão o mundo das maldições e percebe que o único jeito de lidar com essas maldições seria destruir o dedo do diabo... no estômago dele. O tiro sai pela culatra e agora Yuji se torna o hospedeiro da maior maldição da história: Sukuna, mas, misteriosamente, é capaz de controlar a mochila de criança. Ao ver a situação, um poderoso feiticeiro chamado Gojo enxerga potencial no rapaz e decide treiná-lo para usar esse poder a favor da humanidade.",
+      "sinopse": "Após receber a triste notícia de que seu avô não tankou e foi de Toriyama, Yuji bate o recorde de 'dia merda' ao descobrir que, paralelamente a essa situação, seus amigos corriam perigo por brincar com o dedo do diabo. Sem escolha, Yuji corre até seus amigos e descobre em primeira mão o mundo das maldições e dos feiticeiros, percebendo assim que o único jeito de lidar com essas maldições seria destruir o dedo do diabo... no estômago dele. O tiro sai pela culatra e agora Yuji se torna o hospedeiro da maior maldição da história: Sukuna, mas, misteriosamente, é capaz de controlar o encosto. Ao ver a situação, um poderoso feiticeiro chamado Gojo enxerga potencial no rapaz e decide treiná-lo para usar esse poder a favor da humanidade.",
       "recomendacao": "Alta prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -5257,7 +5264,1872 @@
       "manual_episodios": null,
       "manual_status": "Incompleto"
     },
-   {
+        {
+          "id": 147,
+          "titulo_referencia": "Kaguya-sama: Love is War",
+          "id_anilist": [
+            101921,
+            112641,
+            125367,
+            151384,
+            194884,
+            205081
+          ],
+          "dublagem": "dublado",
+          "filmes": 3,
+          "generos": [
+            "romance",
+            "comédia romântica",
+            "comédia",
+            "escolar",
+            "fofo",
+            "slice of life",
+            "drama"
+          ],
+          "sinopse": "De origem humilde, Miyuki conquistou a presidência do conselho estudantil da escola mais prestigiada do Japão após uma longa e dura trajetória. Já a vice-presidente, Kaguya, é naturalmente uma dos maiores prodíos do país e herdeira de uma multimilionária. Os dois são exemplos de perfeição, o orgulho da escola, e os alunos os adoram por suas personalidades descoladas e maduras. Só que ninguém imagina que, apesar das origens de cada um, eles vêm cultivando interess um pelo outro.  Mas infelizmente, o puro orgulho e a falta de experiência dos dois não os deixam expressar isso de maneira honesta. A única saída é fazer o outro se confessar primeiro. Afinal, o amor é uma guerra, e quem se confessar perde.",
+          "recomendacao": "Alta prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": {
+            "conselho": "",
+            "sequencia": [
+              101921,
+              112641,
+              125367,
+              151384,
+              194884,
+              205081
+            ]
+          },
+          "data_lancamento": "12/01/2019",
+          "estudio": [
+            "A-1 Pictures"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": 37,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 148,
+          "titulo_referencia": "Kaiju No. 8",
+          "id_anilist": [
+            153288,
+            178754,
+            204362
+          ],
+          "dublagem": "dublado",
+          "filmes": 1,
+          "generos": [
+            "neo shounen",
+            "shounen",
+            "ação",
+            "comédia",
+            "drama",
+            "fantasia moderna",
+            "romance",
+            "sci-fi",
+            "super poderes",
+            "paranormal",
+            "distopia"
+          ],
+          "sinopse": "Em uma sociedade assolada por constantes ataques de Kaijus, diversos grupos governamentais trabalham juntos para manter a ordem. E entre eles está a pobre e esquecida equipe de limpeza, que esquarteja e dá fim aos cadáveres colossais. Kafka Hibino, de 32 anos, é um desses faxineiros e até hoje sonha em ser um soldado de elite para combater os monstros ao lado de Mina Ashino, sua amiga de infância que atualmente ocupa um dos maiores cargos da linha de frente. Porém, quando kafka está prestes a fazer sua última tentativa de alistamento, ele acaba sendo possuído por um poder misterioso que lhe concede a capacidade de se transformar em um kaiju humanoide do mais alto escalão de combate. Agora, com seu novo amigo, o faxineiro entra no exército para lutar contra esses monstros usando seu poder em segredo de seus novos colegas (para evitar virar mais um cadáver para seus amigos limparem).",
+          "recomendacao": "Alta prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "13/04/2024",
+          "estudio": [
+            "Production I.G"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 149,
+          "titulo_referencia": "Kakegurui",
+          "id_anilist": [
+            98314,
+            100876
+          ],
+          "dublagem": "dublado",
+          "filmes": 0,
+          "generos": [
+            "jogos mentais",
+            "ecchi",
+            "escolar",
+            "esporte",
+            "mistério"
+          ],
+          "sinopse": "Tal qual uma escola pública brasileira, a Hakkaou Private Academy prepara seus alunos para o mundo real: de dia a escola funciona normalmente, mas de noite vira um fodendo cassino. Como todos ali são de famílias ricas, a proposta é que desenvolvam lábia e sagacidade apostando dinheiro com seus colegas e, assim, se tornem herdeiros capazes de tocar os negócios da família. Para manter a ordem, existem 3 regras: seja qual for a aposta, ela deve ser cumprida; se for pego trapaceando, você perde instantaneamente; e se acumular muitas dívidas... você perde sua alforria. Assustador, né? A não ser que você tenha fetiche em adrenalina e aposta... definitivamente assustador.",
+          "recomendacao": "Baixa prioridade",
+          "onde_ver": [
+            "Netflix"
+          ],
+          "ordem": null,
+          "data_lancamento": "01/07/2017",
+          "estudio": [
+            "MAPPA"
+          ],
+          "classificacao_indicativa": 16,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 150,
+          "titulo_referencia": "Kaze no Stigma",
+          "id_anilist": [
+            1691
+          ],
+          "dublagem": "dublado",
+          "filmes": 0,
+          "generos": [
+            "ação",
+            "sobrenatural",
+            "romance",
+            "mistério",
+            "drama"
+          ],
+          "sinopse": "Por ter herdado poderes de vento em vez de fogo e ainda ser solado pela prima mais nova, Kazuma é expulso em desgraça do famigerado clã Kannagi ainda criança. Porém muitos anos se passam, e é registrado um estranho número de membros do clã sendo assassinados por magia de vento. Os Kannagi rapidamente passam a suspeitar que Kazuma possa ter voltado para se vingar deles. Agora ele é obrigado a voltar para casa e trabalhar com a herdeira (sua prima) para achar o verdadeiro culpado e assim livrar sua barra. Mas é claro que não fará isso sem tentar farmar aura e... seduzir a prima?",
+          "recomendacao": "Baixa prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "11/04/2007",
+          "estudio": [
+            "Gonzo"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 151,
+          "titulo_referencia": "Kemono Jihen",
+          "id_anilist": [
+            114085
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "sobrenatural",
+            "criminal",
+            "shounen",
+            "ação",
+            "super poderes",
+            "violência"
+          ],
+          "sinopse": "Kohachi Inugami, um detetive especializado em casos sobrenaturais, está a caminho de um vilarejo distante para investigar um caso da possível aparição de um chupa cu- cabra. Durante sua estadia, ele conhece Dorotabu, um jovem curioso com claros sinais de abuso e exclusão, e decide recrutá-lo como ajudante temporário. Durante a investigação, o jovem descobre sua própria natureza e percebe que o monstro responsável pelo caso é ele mesmo. Porém, o detetive logo o corrige, explicando ao jovem que existem muitas outras pessoas com origens sobrenaturais como ele, inclusive o próprio Kohachi, que se revela um derivado de Tanuki. Resolvido o caso, ele oferece a Dorotabu um cargo de assistente em sua agência, para que o garoto encontre um novo propósito enquanto descobre mais sobre suas origens.",
+          "recomendacao": "Média prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "10/01/2021",
+          "estudio": [
+            "Ajia-Do"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 152,
+          "titulo_referencia": "Kemono Michi: Rise Up",
+          "id_anilist": [
+            107339
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "isekai",
+            "slice of life",
+            "ação",
+            "fantasia",
+            "furry",
+            "comédia",
+            "brainrot",
+            "ecchi"
+          ],
+          "sinopse": "Para proteger seu reino de uma terrível ameaça, a princesa realiza um ritual para invocar o mais forte guerreiro de um mundo paralelo. O que ela não esperava era trazer Genzou Shibata, o fodendo campeão mundial dos pesos pesados em luta livre, que, para azar da pobre princesa, está pouco se fudendo para esse papinho de herói. A verdade é que Genzou sempre sonhou em abrir uma pet shop e passar a vida rodeado de animais fofos, mas precisou ganhar dinheiro com seu incrível talento de lutador. Agora, finalmente, ele se encontra livre das amarras da sociedade, e para melhorar, nesse novo mundo existe uma enorme variação de animais espetaculares! e... Furrys, calmo ai.",
+          "recomendacao": "Baixa prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "02/10/2019",
+          "estudio": [
+            "ENGI"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 153,
+          "titulo_referencia": "KENGAN ASHURA Part I",
+          "id_anilist": [
+            100891,
+            111048,
+            146638,
+            169692
+          ],
+          "dublagem": "dublado",
+          "filmes": 0,
+          "generos": [
+            "porrada",
+            "ação",
+            "cgi",
+            "comédia",
+            "drama",
+            "mistério",
+            "esporte",
+            "violência"
+          ],
+          "sinopse": "No mundo das grandes empresas, negócios são fechados com reuniões formais e muita persuasão, ou pelo menos é o que as pessoas normais pensam. Aqui, os acordos são fechados através de duelos travados por gladiadores recrutados por ambos os lados, uma cultura criada há muitas gerações como método para resolver conflitos entre os nobres. Quem descobre isso é Kazuo Yamashita, um pobre pai solteiro de meia-idade que, sem esperar, é envolvido nesses esquemas e ganha um gladiador de estimação para lutar no lugar de seu chefe. Ele só não contava com a dificuldade de lidar com Ouma Tokita, um lutador desconhecido, mas com uma força digna do título de 'Ashura'. Agora os dois precisam trabalhar em equipe para cumprir as misteriosas expectativas de seu chefe enquanto se fortalecem a cada batalha.",
+          "recomendacao": "Veja o mangá",
+          "onde_ver": [
+            "Netflix"
+          ],
+          "ordem": null,
+          "data_lancamento": "31/07/2019",
+          "estudio": [
+            "Larx Entertainment"
+          ],
+          "classificacao_indicativa": null,
+          "manual_titulo": "Kengan Ashura",
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Finalizado"
+        },
+        {
+          "id": 154,
+          "titulo_referencia": "Kiznaiver",
+          "id_anilist": [
+            21421
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "mistério",
+            "drama",
+            "romance",
+            "comédia",
+            "escolar",
+            "paranormal",
+            "sci-fi"
+          ],
+          "sinopse": "'Para alcançar a paz, os humanos devem compartilhar sua dor': esse é o lema do Kizuna Project, que busca uma tecnologia capaz de conectar as pessoas e acabar com os conflitos. Para completar a pesquisa, é iniciado um experimento em que 7 jovens excêntricos são raptad- convidados a compartilhar seus fardos como Kiznaivers. E entre eles está Katsuhira Agata, um rapaz de passado nebuloso que perdeu a capacidade de sentir dor, o que moldou sua personalidade complacente e indiferente. Forçado a participar, ele decide aproveitar a oportunidade para entender melhor as pessoas enquanto tenta recuperar seus sentimentos.",
+          "recomendacao": "Média prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "09/04/2016",
+          "estudio": [
+            "Trigger"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Finalizado"
+        },
+        {
+          "id": 155,
+          "titulo_referencia": "Komi Can’t Communicate",
+          "id_anilist": [
+            133965,
+            142984
+          ],
+          "dublagem": "dublado",
+          "filmes": 0,
+          "generos": [
+            "comédia romântica",
+            "comédia",
+            "romance",
+            "slice of life",
+            "escolar",
+            "fofo"
+          ],
+          "sinopse": "HitoHito Tadano é um cara mediano cujo único objetivo é desfrutar sua nova vida no ensino médio. Pelo menos era esse o plano, até o destino cruzar seu caminho com o de Shouko Komi, a super estrela da escola, uma garota de aparência fenomenal e personalidade fria e reservada. Só que Tadano, um rapaz muito perspicaz e bom em ler o clima, percebe que toda essa frieza é, na verdade, ansiedade social: Komi é na realidade uma garota muito amável e amigável, mas sofre de um transtorno sério que a impede de se comunicar com aqueles ao seu redor. Comovido, ele decide usar suas capacidades comunicativas para ajudá-la a realizar o sonho de fazer 100 amigos, que acaba de cair para 99. O que os dois não esperavam é que essa escola é basicamente um hospício.",
+          "recomendacao": "Alta prioridade",
+          "onde_ver": [
+            "Netflix"
+          ],
+          "ordem": null,
+          "data_lancamento": "07/10/2021",
+          "estudio": [
+            "OLM"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 156,
+          "titulo_referencia": "KONOSUBA -God's blessing on this wonderful world!",
+          "id_anilist": [
+            21202,
+            21699,
+            102976,
+            136804,
+            187924
+          ],
+          "dublagem": "dublado",
+          "filmes": 3,
+          "generos": [],
+          "sinopse": "Após sofrer uma morte patética, Kazuma Satou vai parar no limbo, diante de uma bela deusa. Ela oferece duas opções: reencarnar normalmente (chato) ou ir para um mundo de fantasia (super legal), levando uma 'trapaça' de sua escolha, para lutar contra o mal etc. Depois de escolher sabiamente, Kazuma ecolha a própria deusa Aqua como sua tapaça! Porém, para seu infortúnio, fora de seu posto ela não passa de um peso morto. Agora os dois terão que formar uma equipe atrapalhada junto de uma maga maluca e uma cavaleira masoquista para embarcar em uma jornada e... não morrer de fome.",
+          "recomendacao": "Média prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "14/01/2016",
+          "estudio": [
+            "Studio Deen"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": 31,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 157,
+          "titulo_referencia": "Kubo Won't Let Me Be Invisible",
+          "id_anilist": [
+            148969
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "fofo",
+            "comédia romântica",
+            "romance",
+            "comédia",
+            "slice of life",
+            "escolar"
+          ],
+          "sinopse": "Facilmente confundido com um elemento de cenário, Junta Shiraishi só quer desfrutar sua estreia no ensino médio. Porém, uma estranha circunstância o torna praticamente invisível para quem está ao seu redor. Mas existe alguém que faz questão de notá-lo: sua colega de classe Nagisa Kubo, que se recusa a deixar o garoto em paz.",
+          "recomendacao": "Média prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "11/01/2023",
+          "estudio": [
+            "Pine Jam"
+          ],
+          "classificacao_indicativa": "Livre",
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 158,
+          "titulo_referencia": "LAZARUS",
+          "id_anilist": [
+            167336
+          ],
+          "dublagem": "dublado",
+          "filmes": 0,
+          "generos": [
+            "ação",
+            "mistério",
+            "criminal",
+            "delinquente",
+            "distopia",
+            "sci-fi"
+          ],
+          "sinopse": "O ano é 2052, e uma súbita notícia choca o mundo: Deniz Skinner revela que seu remédio Hapna, supostamente um analgésico perfeito, era na verdade um veneno extremamente elaborado. Todos que tomaram a droga começarão a morrer em 1 mês, a menos que consigam a cura que está com ele. Em outras palavras, Deniz propõe um pega-pega valendo a vida de milhares de pessoas em protesto contra o rumo podre da humanidade. Em resposta, o governo forma um esquadrão descartável para localizá-lo e persegui-lo, composto por criminosos e gente envolvida com o crime (basicamente o Esquadrão Suicida). Entre eles se destaca um BRASILEIRO muito pilantra que tem fetiche em escapar de prisões.",
+          "recomendacao": "Alta prioridade",
+          "onde_ver": [
+            "HBO Max"
+          ],
+          "ordem": null,
+          "data_lancamento": "06/04/2025",
+          "estudio": [
+            "MAPPA"
+          ],
+          "classificacao_indicativa": 16,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Finalizado"
+        },
+        {
+          "id": 159,
+          "titulo_referencia": "Link Click",
+          "id_anilist": [
+            126403,
+            136484,
+            170166,
+            191832
+          ],
+          "dublagem": "dublado",
+          "filmes": 0,
+          "generos": [
+            "viagem no tempo",
+            "sobrenatural",
+            "criminal",
+            "ação",
+            "drama",
+            "mistério",
+            "super poderes"
+          ],
+          "sinopse": "Indo contra todas as forças do universo, vamos falar do primeiro e único anime chinês bom: Dizem que uma foto vale mais que mil palavras, logo, ela pode esconder inúmeros segredos. Corre o boato de que há uma loja de fotografias, administrada por uma bruxa, capaz de revelá-los. Mas a verdade é que a loja conta com Cheng Xiaoshi e Lu Guang, dois amigos com poderes misteriosos que permitem ver o momento da foto pelos olhos do fotógrafo: Xiaoshi entra em ação e Lu Guang o guia para que não cometa erros. Porém, viajar ao passado é arriscado, e uma pequena alteração pode fud- acabar com a nossa linha do tempo. Por isso, 2 regras: você só tem 12 horas e NADA DE MUDAR O PASSADO... mesmo que ele possa ser doloroso.",
+          "recomendacao": "Alta prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "30/04/2021",
+          "estudio": [
+            "LAN Studio"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 160,
+          "titulo_referencia": "Lookism",
+          "id_anilist": [
+            158539
+          ],
+          "dublagem": "dublado",
+          "filmes": 0,
+          "generos": [
+            "sobrenatural",
+            "ação",
+            "comédia",
+            "delinquente",
+            "drama",
+            "escolar",
+            "harém",
+            "porrada",
+            "romance"
+          ],
+          "sinopse": "Já desejou acordar em um corpo diferente? Um corpo atraente, forte e atlético... Uma fantasia bem depreciativa, mas que vira realidade para Park Hyung Suk. Nosso menino Park, que não passava de mais uma vítima de bullying por ser feio pra caralho, misteriosamente desperta totalmente mudado logo antes de começar a vida em uma nova escola. Como não é trouxa, decide aproveitar ao máximo essa fase feliz e popular. Mas, como o mundo não é um morango, há uma condição: toda vez que dorme, ele acorda no outro corpo, alternando entre o original e o bonitão, no lugar onde os deixou. E, como se não bastasse, parece haver mais uma regra: atrair confusão.",
+          "recomendacao": "Baixa prioridade",
+          "onde_ver": [
+            "Netflix"
+          ],
+          "ordem": null,
+          "data_lancamento": "08/12/2022",
+          "estudio": [
+            "Studio Mir"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 161,
+          "titulo_referencia": "Love After World Domination",
+          "id_anilist": [
+            132010
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "romeu e julieta",
+            "ação",
+            "comédia",
+            "comédia romântica",
+            "criminal",
+            "ecchi",
+            "fantasia moderna",
+            "fofo",
+            "romance"
+          ],
+          "sinopse": "O que aconteceria se o Ranger vermelho se apaixonasse por uma comandante do exército do mal? Bom, tá aí a resposta.",
+          "recomendacao": "Média prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "08/04/2022",
+          "estudio": [
+            "Project No.9"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 162,
+          "titulo_referencia": "Love Tyrant",
+          "id_anilist": [
+            21517
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "harém",
+            "comédia romântica",
+            "comédia",
+            "ecchi",
+            "escolar",
+            "romance",
+            "sobrenatural"
+          ],
+          "sinopse": "Imagine a seguinte situação: você tranquilo em casa, até que uma garota de cosplay aparece na sua porta alegando ser um cupido com um caderno mágico chamado Kiss note. E devido a um pequeno deslize, a vida DELA e, pasme, sua VIDA SEXUAL correm perigo caso VOCÊ não arrume uma namorada em 24 horas. É nessa enrascada que Seiji Aino se mete. E, se você ainda não achou a situação complicada o suficiente, saiba que o primeiro alvo dele é uma maluca psicopata (e quando eu digo 'primeiro', é porque não será o último).",
+          "recomendacao": "Baixa prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "06/04/2017",
+          "estudio": [
+            "Zexcs"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 163,
+          "titulo_referencia": "Love, Chunibyo & Other Delusions",
+          "id_anilist": [
+            14741,
+            16934,
+            18671,
+            98762
+          ],
+          "dublagem": "não dublado",
+          "filmes": 2,
+          "generos": [
+            "comédia romântica",
+            "comédia",
+            "romance",
+            "escolar",
+            "fofo",
+            "slice of life"
+          ],
+          "sinopse": "Todos tivemos na escola aquela fase da qual não nos orgulhamos: para alguns, pintar as unhas de preto; para outros, correr com os braços para trás. Mas existem casos graves de dissociação de identidade, em que a pessoa continua acreditando nas próprias fantasias mesmo depois do ensino fundamental: são os chamados Chuunibyou. Com isso em mente, conhecemos Yuuta Togashi, um ex-Chuunibyou que tenta apagar o passado a todo custo para ter um ensino médio normal. Só que esse passado volta para atormentá-lo na forma de uma garota fofa com Chuunibyou, que insiste em recrutá-lo para seu exército de magos lendários (brincar com ela). Agora nosso reabilitado rapaz terá que aturar as esquisitices de sua companheira de alto nível (de problemas mentais).",
+          "recomendacao": "Alta prioridade",
+          "onde_ver": [],
+          "ordem": null,
+          "data_lancamento": "04/10/2012",
+          "estudio": [
+            "Kyoto Animation"
+          ],
+          "classificacao_indicativa": 12,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": null
+        },
+        {
+          "id": 164,
+          "titulo_referencia": "Love, Election and Chocolate",
+          "id_anilist": [
+            12175
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "escolar",
+            "romance",
+            "comédia romântica",
+            "comédia",
+            "harém",
+            "drama"
+          ],
+          "sinopse": "É época de eleição para o conselho estudantil, e o candidato favorito propõe diversas mudanças, incluindo a abolição de clubes inúteis. Por algum motivo desconhecido, os membros do clube de Degustação Culinária se sentem ameaçados e se veem obrigados a concorrer à presidência para evitar esse destino. O que eles não esperavam era a bagunça que viria, cheia de amor, eleição e chocolate (cinema).",
+          "recomendacao": "Baixa prioridade",
+          "onde_ver": [],
+          "ordem": null,
+          "data_lancamento": "06/07/2012",
+          "estudio": [
+            "AIC Build"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Finalizado"
+        },
+        {
+          "id": 165,
+          "titulo_referencia": "Made in Abyss",
+          "id_anilist": [
+            97986,
+            101343,
+            101344,
+            100643,
+            114745
+          ],
+          "dublagem": "dublado",
+          "filmes": 2,
+          "generos": [
+            "aventura",
+            "ação",
+            "distopia",
+            "drama",
+            "fantasia",
+            "fem-protag",
+            "fofo",
+            "good vibes",
+            "mistério",
+            "sci-fi",
+            "sobrenatural",
+            "tensão",
+            "violência"
+          ],
+          "sinopse": "O Abismo é uma cratera colossal e misteriosa que perfura a Terra até profundidades ainda desconhecidas pela humanidade. Lar de criaturas, flora, civilizações e tecnologias enigmáticas, ele naturalmente atrai exploradores curiosos, apelidados de Mergulhadores e ranqueados pela cor de seus apitos conforme a experiência. E assim temos Riko, uma jovem aventureira que decide finalmente descer o abismo em busca da mãe desaparecida, junto de seu novo amigo, um ciborgue com amnésia. O que pode dar errado?",
+          "recomendacao": "Alta prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "07/07/2017",
+          "estudio": [
+            "Kinema Citrus"
+          ],
+          "classificacao_indicativa": 18,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": null
+        },
+        {
+          "id": 166,
+          "titulo_referencia": "Magical Senpai",
+          "id_anilist": [
+            105074
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "comédia romântica",
+            "comédia",
+            "ecchi",
+            "educativo",
+            "romance",
+            "slice of life"
+          ],
+          "sinopse": "Você é um calouro do ensino médio e, contra a sua vontade, precisa se matricular em algum clube escolar. Assim, decide ir atrás de um que exija o mínimo de esforço. No caminho, acaba achando algo estranho: um clube de mágica liderado por uma veterana esquisita que acha que sabe fazer truques, mas sempre acaba falhando de formas constrangedoras (e surpreendentemente safadas). Mas sei lá né, parece divertido.",
+          "recomendacao": "Baixa prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "10/07/2019",
+          "estudio": [
+            "LIDENFILMS"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": null
+        },
+        {
+          "id": 167,
+          "titulo_referencia": "Makeine: Too Many Losing Heroines!",
+          "id_anilist": [
+            171457,
+            189796
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "comédia romântica",
+            "comédia",
+            "harém",
+            "escolar",
+            "romance",
+            "slice of life"
+          ],
+          "sinopse": "Kazuhiko Nukumizu se considera só um coadjuvante com uma pacata vida de estudante, que no máximo pondera como seria viver uma comédia romântica de anime (bom, você não vai adivinhar o que acontece). Ao testemunhar por acidente um dos maiores foras da humanidade, ele conhece Anna, a garota que acaba de ser terrivelmente rejeitada pelo amigo de infância e que passa a usar o pobre rapaz para desabafar. A relação dos dois vai se aprofundando enquanto encontram mais garotas em situações parecidas, formando um estranho clube de perdedoras... e seu amigo com bons conselhos?",
+          "recomendacao": "Alta prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "13/07/2024",
+          "estudio": [
+            "A-1 Pictures"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": null
+        },
+        {
+          "id": 168,
+          "titulo_referencia": "Maoyu: Archenemy & Hero",
+          "id_anilist": [
+            14833
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "romeu e julieta",
+            "administração",
+            "aventura",
+            "ação",
+            "drama",
+            "fantasia",
+            "romance"
+          ],
+          "sinopse": "Depois de finalmente chegar ao boss final, nosso herói descobre que 'o' Rei demônio é, na verdade, uma linda dama que busca a ajuda dele para manter a prosperidade entre as raças. Ela nunca quis eliminar a raça humana, e até os próprios humanos teriam muito a perder com o fim da guerra. Diante dos argumentos e da natureza surpreendentemente gentil da moça, o guerreiro decide cooperar com o diabo (mas tb né, com 2 argumento daquele taman-). Só que essa simples cooperação começa a evoluir para algo mais.",
+          "recomendacao": "Média prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "05/01/2013",
+          "estudio": [
+            "Arms"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": null
+        },
+        {
+          "id": 169,
+          "titulo_referencia": "MARRIAGETOXIN",
+          "id_anilist": [
+            199547
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "comédia romântica",
+            "aventura",
+            "ação",
+            "comédia",
+            "criminal",
+            "ecchi",
+            "harém",
+            "paranormal",
+            "romance",
+            "super poderes"
+          ],
+          "sinopse": "Nas sombras de uma sociedade movida pelo sangue derramado em conflitos, famílias de assassinos transmitem suas técnicas originais de geração em geração. Entre as mais prestigiadas está o Clã Gero, reverenciado por seus refinadíssimos métodos de envenenamento, mas que vive um problema inusitado: o herdeiro não pretende ter descendentes, pelo menos não com qualqeur uma. A situação aperta quando decidem que, se ele continuar de gracinha, sua irmã (lésbica) será casada com um homem para perpetuar o clã no lugar dele. Sem escolha, Hikaru Gero e seu novo amig'o' expert em romance vão em busca de uma pretendente digna, e principalmente... tornar ele digno dela.",
+          "recomendacao": "Média prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "07/04/2026",
+          "estudio": [
+            "Bones Film"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": null
+        },
+        {
+          "id": 170,
+          "titulo_referencia": "Masamune-kun's Revenge",
+          "id_anilist": [
+            21857
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "comédia romântica",
+            "comédia",
+            "ecchi",
+            "escolar",
+            "harém",
+            "romance"
+          ],
+          "sinopse": "Dizem que o pior que ela pode dizer é 'Não', mas nosso pobre garoto Masamune Makabe descobriu em primeira mão quão cruel é essa mentira. Apelidado de Porquinho e rejeitado de maneira brutal, ele decide dedicar a vida a se vingar da patricinha: passa por aquela transformação de pós-término e fica bonitão a tempo de estrear no ensino médio para retribuir o fora que ele tomou. Por pura COINCIDÊNCIA, ele acaba se reencontranado com Aki Adagaki, a mesma garota de anos atás, e que agora, está em sua turma e não reconhece o rapaz completamente mudado. Com os astros alinhados, chegou a oportunidade perfeita, ou era isso que ele pensava. Em seu armário surge uma carta misteriosa, cujo remetente anônimo insinua conhecer seu passado sombrio e parece ameaçar seu plano incrível.",
+          "recomendacao": "Baixa prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "05/01/2017",
+          "estudio": [
+            "Silver Link"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": null
+        },
+        {
+          "id": 171,
+          "titulo_referencia": "MASHLE: MAGIC AND MUSCLES",
+          "id_anilist": [
+            151801,
+            166610,
+            177704
+          ],
+          "dublagem": "dublado",
+          "filmes": 0,
+          "generos": [
+            "fantasia",
+            "aventura",
+            "ação",
+            "comédia",
+            "escolar",
+            "family friendly",
+            "magia",
+            "porrada",
+            "shounen"
+          ],
+          "sinopse": "Nesse mundo de fantasia, todas as pessoas nascem com marcas no rosto que revelam sua capacidade mágica e decidem se você é ou não digno de seguir o caminho para se tornar um grande mago. Porém, existe uma única exceção: Mash, um rapaz desprovido de marcas e de qualquer poder mágico, uma estranha condição que obriga o pobre garoto a se esconder na floresta para não ser capturado como aberração. O que ninguém esperava é que o tédio faria o garoto dedicar todo o seu tempo a malhar e se fortalecer... algo que claramente passou do ponto. Até que sua paz é interrompida por uma série de eventos que o forçam a frequentar em uma escola de magia, e ainda por cima com a condição de virar um estudante de honra! Agora, o Saitama Jr. terá que usar sua força sobre-humana para disfarçar sua falta de magia. É o ditado: só usa magia quem não se garante no soco.",
+          "recomendacao": "Alta prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "08/04/2023",
+          "estudio": [
+            "A-1 Pictures"
+          ],
+          "classificacao_indicativa": 12,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": null
+
+
+    },
+    {
+      "id": 172,
+      "titulo_referencia": "Medaka Kuroiwa is Impervious to My Charms",
+      "id_anilist": [
+        177552
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "05/04/2024",
+      "estudio": [
+        "TMS Entertainment"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 173,
+      "titulo_referencia": "Megalobox",
+      "id_anilist": [
+        100298
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "06/04/2018",
+      "estudio": [
+        "Nippon TV"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 174,
+      "titulo_referencia": "Mieruko-chan",
+      "id_anilist": [
+        131083
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "03/10/2021",
+      "estudio": [
+        "Passione"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 175,
+      "titulo_referencia": "Miss Kobayashi's Dragon Maid",
+      "id_anilist": [
+        21776
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "12/01/2017",
+      "estudio": [
+        "Kyoto Animation"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 176,
+      "titulo_referencia": "Mission: Yozakura Family",
+      "id_anilist": [
+        158898
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/04/2024",
+      "estudio": [
+        "Tatsunoko Production"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 177,
+      "titulo_referencia": "Mob Psycho 100",
+      "id_anilist": [
+        21507
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "12/07/2016",
+      "estudio": [
+        "Bones"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 178,
+      "titulo_referencia": "Monogatari Series",
+      "id_anilist": [
+        5081,
+        9260,
+        21399,
+        21400,
+        11597,
+        15689,
+        17074,
+        20593,
+        20918,
+        21262,
+        21520,
+        21745,
+        100815
+      ],
+      "dublagem": "não dublado",
+      "filmes": 3,
+      "generos": [
+        "sobrenatural",
+        "mistério",
+        "ação",
+        "comédia",
+        "romance",
+        "ecchi",
+        "violência"
+      ],
+      "sinopse": "Devido a um certo evento, Koyomi é promovido de estudante do ensino médio para um meio-vampiro estudante do ensino médio. Agora, com seus poderes e seu conhecimento sobre o sobrenatural, ele ajudará pobres vítimas de fenômenos sobrenaturais com seu coração nobre. Mas só se forem garotas.",
+      "recomendacao": "Baixa prioridade",
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": {
+        "conselho": "Esse anime tem 4 ordens possíveis para se ver, então vamos na que o autor recomenda:",
+        "sequencia": [
+          5081,
+          9260,
+          21399,
+          21400,
+          11597,
+          15689,
+          17074,
+          20593,
+          20918,
+          21262,
+          21520,
+          21745,
+          100815
+        ]
+      },
+      "data_lancamento": "03/07/2009",
+      "estudio": [
+        "Shaft"
+      ],
+      "classificacao_indicativa": 16,
+      "manual_titulo": "Monogatari Series",
+      "manual_capa": null,
+      "manual_episodios": 102,
+      "manual_status": null
+    },
+    {
+      "id": 179,
+      "titulo_referencia": "Monster Musume: Everyday Life With Monster Girls",
+      "id_anilist": [
+        21093
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "08/07/2015",
+      "estudio": [
+        "Lerche"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 180,
+      "titulo_referencia": "Mother of the Goddess’ Dormitory",
+      "id_anilist": [
+        117989
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "11/07/2021",
+      "estudio": [
+        "Arvo Animation"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 181,
+      "titulo_referencia": "Mushoku Tensei: Jobless Reincarnation",
+      "id_anilist": [
+        108465
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "11/01/2021",
+      "estudio": [
+        "Studio Bind"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 182,
+      "titulo_referencia": "My Daughter Left the Nest and Returned an S-Rank Adventurer",
+      "id_anilist": [
+        156184
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "01/01/2025",
+      "estudio": [
+        "ENGI"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 183,
+      "titulo_referencia": "My Deer Friend Nokotan",
+      "id_anilist": [
+        175977
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/07/2024",
+      "estudio": [
+        "Doga Kobo"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 184,
+      "titulo_referencia": "My Dress-Up Darling",
+      "id_anilist": [
+        132405
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll",
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "09/01/2022",
+      "estudio": [
+        "CloverWorks"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 185,
+      "titulo_referencia": "My First Girlfriend is a Gal",
+      "id_anilist": [
+        97863
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "12/07/2017",
+      "estudio": [
+        "Doga Kobo"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 186,
+      "titulo_referencia": "My Girlfriend is Shobitch",
+      "id_anilist": [
+        98951
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [
+        "comédia romântica",
+        "ecchi",
+        "slice of life"
+      ],
+      "sinopse": "Haruka sempre teve uma queda pela perfeita e famosa representante de classe, Akiho, e finalmente decide confessar seus sentimentos. O que ele não esperava era que ela aceitasse com tamanha facilidade, nem que fosse tão... estranha? Akiho é surpreendentemente pervertida e só faz piadas e comentários de teor sexual. “Ó céus, no que eu me meti?”",
+      "recomendacao": "Baixa prioridade",
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/10/2017",
+      "estudio": [
+        "Diomedéa"
+      ],
+      "classificacao_indicativa": 16,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 187,
+      "titulo_referencia": "My Hero Academia",
+      "id_anilist": [
+        21459
+      ],
+      "dublagem": "dublado",
+      "filmes": 4,
+      "generos": [
+        "shounen",
+        "super poderes",
+        "sci-fi"
+      ],
+      "sinopse": "Midoriya sempre sonhou em se tornar o maior herói de todos, tal qual seu ídolo, All Might. Porém, o pé-frio do caralho consegue a proeza de ser um dos poucos humanos sem superpoder e sem possibilidade alguma de ser um herói. Ou era isso que ele pensava, até que, um dia, ao se encontrar com seu ídolo, ele recebe um voto de confiança junto de um poder latente que caberá ao rapaz conseguir dominar... sem quebrar os ossos no processo.",
+      "recomendacao": "Alta prioridade",
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "03/04/2016",
+      "estudio": [
+        "Bones"
+      ],
+      "classificacao_indicativa": 14,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": "Finalizado"
+    },
+    {
+      "id": 188,
+      "titulo_referencia": "My Hero Academia: Vigilantes",
+      "id_anilist": [
+        185736
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/04/2025",
+      "estudio": [
+        "Bones"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 189,
+      "titulo_referencia": "My Little Monster",
+      "id_anilist": [
+        14227
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "02/10/2012",
+      "estudio": [
+        "Brain's Base"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 190,
+      "titulo_referencia": "My Sister, My Writer",
+      "id_anilist": [
+        100382
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "11/10/2018",
+      "estudio": [
+        "Encourage Films"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 191,
+      "titulo_referencia": "My Teen Romantic Comedy SNAFU",
+      "id_anilist": [
+        14813,
+        20698,
+        108489
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "05/04/2013",
+      "estudio": [
+        "Brain's Base"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 192,
+      "titulo_referencia": "Myriad Colors Phantom World",
+      "id_anilist": [
+        21306
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/01/2016",
+      "estudio": [
+        "Kyoto Animation"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 193,
+      "titulo_referencia": "NANBAKA",
+      "id_anilist": [
+        21051
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "05/10/2016",
+      "estudio": [
+        "Satelight"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 194,
+      "titulo_referencia": "Naruto",
+      "id_anilist": [
+        20
+      ],
+      "dublagem": "dublado",
+      "filmes": 12,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll",
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "03/10/2002",
+      "estudio": [
+        "Pierrot"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 195,
+      "titulo_referencia": "Neon Genesis Evangelion",
+      "id_anilist": [
+        30
+      ],
+      "dublagem": "dublado",
+      "filmes": 1,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "04/10/1995",
+      "estudio": [
+        "Gainax"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 196,
+      "titulo_referencia": "No Game, No Life",
+      "id_anilist": [
+        19815
+      ],
+      "dublagem": "não dublado",
+      "filmes": 1,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "09/04/2014",
+      "estudio": [
+        "Madhouse"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 197,
+      "titulo_referencia": "No Longer Allowed in Another World",
+      "id_anilist": [
+        152137
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/07/2024",
+      "estudio": [
+        "Studio Gokumi"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 198,
+      "titulo_referencia": "Noragami",
+      "id_anilist": [
+        20447
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll",
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "05/01/2014",
+      "estudio": [
+        "Bones"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 199,
+      "titulo_referencia": "Nyaruko: Crawling with Love!",
+      "id_anilist": [
+        11785
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "10/04/2012",
+      "estudio": [
+        "DLE"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 200,
+      "titulo_referencia": "ONE PIECE",
+      "id_anilist": [
+        21
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll",
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "20/10/1999",
+      "estudio": [
+        "Toei Animation"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": "imagens_manuais/One piece.jpg",
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 201,
+      "titulo_referencia": "One-Punch Man",
+      "id_anilist": [
+        21087
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "05/10/2015",
+      "estudio": [
+        "Madhouse",
+        "J.C.Staff"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 202,
+      "titulo_referencia": "Oreimo",
+      "id_anilist": [
+        8769
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "03/10/2010",
+      "estudio": [
+        "AIC Build"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 203,
+      "titulo_referencia": "Oreshura",
+      "id_anilist": [
+        14749
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "06/01/2013",
+      "estudio": [
+        "A-1 Pictures"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 204,
+      "titulo_referencia": "ORESUKI: Are you the only one who loves me?",
+      "id_anilist": [
+        104464
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "03/10/2019",
+      "estudio": [
+        "Connect"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 205,
+      "titulo_referencia": "ORIENT",
+      "id_anilist": [
+        128034
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "06/01/2022",
+      "estudio": [
+        "A.C.G.T."
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 206,
+      "titulo_referencia": "OSHI NO KO",
+      "id_anilist": [
+        150672
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "12/04/2023",
+      "estudio": [
+        "Doga Kobo"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 207,
+      "titulo_referencia": "Our Dating Story: The Experienced You and The Inexperienced Me",
+      "id_anilist": [
+        154459
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/01/2024",
+      "estudio": [
+        "Bibury Animation Studios"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 208,
+      "titulo_referencia": "Our Last Crusade or the Rise of a New World",
+      "id_anilist": [
+        112667,
+        139825
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/10/2020",
+      "estudio": [
+        "Silver Link"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 209,
+      "titulo_referencia": "Overlord",
+      "id_anilist": [
+        20832
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/07/2015",
+      "estudio": [
+        "Madhouse"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
       "id": 210,
       "titulo_referencia": "Phoenix Wright: Ace Attorney − Spirit of Justice Prologue",
       "id_anilist": [
@@ -5271,9 +7143,10 @@
         "mistério",
         "comédia",
         "drama",
+        "criminal",
         "jogos mentais"
       ],
-      "sinopse": "Phoenix é apenas um jovem promissor que sonha em defender pessoas inocentes nos julgamentos como o melhor advogado possível. O que será algo consideravelmente difícil quando todos os seus clientes são acusados de assassinato e do outro lado se encontra um promotor de extremo renome invicto com 3 testemunhas compradas, 2 provas forjadas e com o juiz dentro do bolso. Mas ele tem um dedo e ele vai PROTESTAR.",
+      "sinopse": "Phoenix é apenas um jovem promissor que sonha em defender pessoas inocentes nos julgamentos como o melhor advogado possível. O que será consideravelmente difícil quando todos os seus clientes são acusados de assassinato e, do outro lado, se encontra um promotor de extremo renome, invicto, com 3 testemunhas compradas, 2 provas forjadas e o juiz dentro do bolso. Mas ele tem um dedo e ele vai PROTESTAR.",
       "recomendacao": "Média prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -5289,7 +7162,2184 @@
       "manual_episodios": null,
       "manual_status": "Finalizado"
     },
-        {
+    {
+      "id": 211,
+      "titulo_referencia": "Platinum End",
+      "id_anilist": [
+        127401
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "08/10/2021",
+      "estudio": [
+        "Signal.MD"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 212,
+      "titulo_referencia": "Plunderer",
+      "id_anilist": [
+        101168
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "09/01/2020",
+      "estudio": [
+        "Geek Toys"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 213,
+      "titulo_referencia": "Pokémon",
+      "id_anilist": [
+        527
+      ],
+      "dublagem": "dublado",
+      "filmes": 23,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "01/04/1997",
+      "estudio": [
+        "OLM"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 214,
+      "titulo_referencia": "Prison School",
+      "id_anilist": [
+        20807
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "11/07/2015",
+      "estudio": [
+        "J.C.Staff"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 215,
+      "titulo_referencia": "Pseudo Harem",
+      "id_anilist": [
+        163623
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/07/2024",
+      "estudio": [
+        "Quad"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 216,
+      "titulo_referencia": "RADIANT",
+      "id_anilist": [
+        101024
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "06/10/2018",
+      "estudio": [
+        "Lerche"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 217,
+      "titulo_referencia": "Ragna Crimson",
+      "id_anilist": [
+        146493
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "01/10/2023",
+      "estudio": [
+        "Silver Link"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 218,
+      "titulo_referencia": "Ranking of Kings",
+      "id_anilist": [
+        113717
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "15/10/2021",
+      "estudio": [
+        "WIT Studio"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 219,
+      "titulo_referencia": "Ranma ½",
+      "id_anilist": [
+        210
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "05/10/2024",
+      "estudio": [
+        "MAPPA",
+        "Studio Deen"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 220,
+      "titulo_referencia": "Rascal Does Not Dream of Bunny Girl Senpai",
+      "id_anilist": [
+        101291
+      ],
+      "dublagem": "dublado",
+      "filmes": 1,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "04/10/2018",
+      "estudio": [
+        "CloverWorks"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 221,
+      "titulo_referencia": "Re:ZERO -Starting Life in Another World-",
+      "id_anilist": [
+        21355
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "04/04/2016",
+      "estudio": [
+        "White Fox"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 222,
+      "titulo_referencia": "Remake Our Life!",
+      "id_anilist": [
+        114065
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [
+        "drama",
+        "comédia",
+        "romance",
+        "sobrenatural",
+        "mistério",
+        "viagem no tempo",
+        "harém"
+      ],
+      "sinopse": "Kyouya é um desenvolvedor de jogos que vive se lamentando pela sua vida de merda, tanto que DEUS fica de saco cheio e decide dar uma segunda chance pra esse cara (mais ou menos isso). Agora, de volta ao passado, Kyouya (o cara que nem da própria vida conseguiu cuidar) decide ajudar e aconselhar seus colegas de faculdade, na esperança de que isso não gere mais arrependimentos para o rapaz.",
+      "recomendacao": "Média prioridade",
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "03/07/2021",
+      "estudio": [
+        "Brain's Base"
+      ],
+      "classificacao_indicativa": 16,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 223,
+      "titulo_referencia": "Rent-a-Girlfriend",
+      "id_anilist": [
+        113813
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "11/07/2020",
+      "estudio": [
+        "TMS Entertainment"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 224,
+      "titulo_referencia": "Restaurant to Another World",
+      "id_anilist": [
+        97617
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "04/07/2017",
+      "estudio": [
+        "Silver Link"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 225,
+      "titulo_referencia": "Rokka -Braves of the Six Flowers-",
+      "id_anilist": [
+        20955
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "04/07/2015",
+      "estudio": [
+        "Passione"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 226,
+      "titulo_referencia": "Rooster Fighter",
+      "id_anilist": [
+        179813
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "02/10/2025",
+      "estudio": [
+        "Hatena"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 227,
+      "titulo_referencia": "Rosario + Vampire",
+      "id_anilist": [
+        2993
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "03/01/2008",
+      "estudio": [
+        "Gonzo"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 228,
+      "titulo_referencia": "RWBY: Ice Queendom",
+      "id_anilist": [
+        146668
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [],
+      "ordem": null,
+      "data_lancamento": "18/07/2013",
+      "estudio": [
+        "Rooster Teeth"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 229,
+      "titulo_referencia": "Sabikui Bisco",
+      "id_anilist": [
+        130591
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "10/01/2022",
+      "estudio": [
+        "OZ"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 230,
+      "titulo_referencia": "SAKAMOTO DAYS",
+      "id_anilist": [
+        177709
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "11/01/2025",
+      "estudio": [
+        "TMS Entertainment"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 231,
+      "titulo_referencia": "School Babysitters",
+      "id_anilist": [
+        98503
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/01/2018",
+      "estudio": [
+        "Brain's Base"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 232,
+      "titulo_referencia": "School Days",
+      "id_anilist": [
+        756
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [],
+      "ordem": null,
+      "data_lancamento": "04/07/2007",
+      "estudio": [
+        "TNK"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 233,
+      "titulo_referencia": "Science Fell in Love, So I Tried to Prove It",
+      "id_anilist": [
+        107067,
+        125124
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "11/01/2020",
+      "estudio": [
+        "Doga Kobo"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 234,
+      "titulo_referencia": "Sentenced to Be a Hero",
+      "id_anilist": [
+        167152
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "08/01/2025",
+      "estudio": [
+        "EMT Squared"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 235,
+      "titulo_referencia": "Seraph of the End: Vampire Reign",
+      "id_anilist": [
+        20829
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "04/04/2015",
+      "estudio": [
+        "WIT Studio"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 236,
+      "titulo_referencia": "SERVAMP",
+      "id_anilist": [
+        21269
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "05/07/2016",
+      "estudio": [
+        "Brain's Base"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 237,
+      "titulo_referencia": "Seton Academy: Join the Pack!",
+      "id_anilist": [
+        112293
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/01/2020",
+      "estudio": [
+        "Doga Kobo"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 238,
+      "titulo_referencia": "Shangri-La Frontier",
+      "id_anilist": [
+        151970
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "01/10/2023",
+      "estudio": [
+        "C2C"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 239,
+      "titulo_referencia": "Shikimori's Not Just a Cutie",
+      "id_anilist": [
+        127911
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "10/04/2022",
+      "estudio": [
+        "Doga Kobo"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 240,
+      "titulo_referencia": "SHIMONETA: A Boring World Where the Concept of Dirty Jokes Doesn’t Exist",
+      "id_anilist": [
+        20910
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "04/07/2015",
+      "estudio": [
+        "J.C.Staff"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 241,
+      "titulo_referencia": "Shuumatsu no Valkyrie IV",
+      "id_anilist": [
+        138056,
+        187921,
+        213580,
+        127399
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "17/06/2021",
+      "estudio": [
+        "Graphinica"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 242,
+      "titulo_referencia": "Solo Leveling",
+      "id_anilist": [
+        151807
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/01/2024",
+      "estudio": [
+        "A-1 Pictures"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 243,
+      "titulo_referencia": "Soul Eater",
+      "id_anilist": [
+        3588
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll",
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/04/2008",
+      "estudio": [
+        "Bones"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 244,
+      "titulo_referencia": "SPY x FAMILY",
+      "id_anilist": [
+        140960
+      ],
+      "dublagem": "dublado",
+      "filmes": 3,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "09/04/2022",
+      "estudio": [
+        "WIT Studio",
+        "CloverWorks"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 245,
+      "titulo_referencia": "Strike the Blood",
+      "id_anilist": [
+        18277
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "04/10/2013",
+      "estudio": [
+        "Silver Link"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 246,
+      "titulo_referencia": "Suicide Squad ISEKAI",
+      "id_anilist": [
+        166710
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Hulu",
+        "Disney+",
+        "HBO Max"
+      ],
+      "ordem": null,
+      "data_lancamento": "27/06/2024",
+      "estudio": [
+        "WIT Studio"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 247,
+      "titulo_referencia": "Sword Art Online",
+      "id_anilist": [
+        11757
+      ],
+      "dublagem": "dublado",
+      "filmes": 4,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll",
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "08/07/2012",
+      "estudio": [
+        "A-1 Pictures"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 248,
+      "titulo_referencia": "Takopii no Genzai: Arigatou, Mata Ashita",
+      "id_anilist": [
+        185407,
+        212539
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": null,
+      "estudio": null,
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 249,
+      "titulo_referencia": "Talentless Nana",
+      "id_anilist": [
+        117343
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "04/10/2020",
+      "estudio": [
+        "Satelight"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 250,
+      "titulo_referencia": "Tawawa on Monday",
+      "id_anilist": [
+        97716
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [],
+      "ordem": null,
+      "data_lancamento": "07/04/2016",
+      "estudio": [
+        "Gokumi"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 251,
+      "titulo_referencia": "Teasing Master Takagi-san",
+      "id_anilist": [
+        99468
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll",
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "08/01/2018",
+      "estudio": [
+        "Shin-Ei Animation"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 252,
+      "titulo_referencia": "TenPuru",
+      "id_anilist": [
+        160447
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "13/04/2025",
+      "estudio": [
+        "Asahi Production"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 253,
+      "titulo_referencia": "That Time I Got Reincarnated as a Slime",
+      "id_anilist": [
+        101280
+      ],
+      "dublagem": "dublado",
+      "filmes": 3,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "02/10/2018",
+      "estudio": [
+        "8bit"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 254,
+      "titulo_referencia": "The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You",
+      "id_anilist": [
+        162694,
+        172258,
+        200637
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/10/2023",
+      "estudio": [
+        "Bibury Animation CG"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 255,
+      "titulo_referencia": "The Angel Next Door Spoils Me Rotten",
+      "id_anilist": [
+        143338
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/01/2023",
+      "estudio": [
+        "Doga Kobo"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 256,
+      "titulo_referencia": "The Apothecary Diaries",
+      "id_anilist": [
+        161645
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "22/10/2023",
+      "estudio": [
+        "OLM"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 257,
+      "titulo_referencia": "The Case Study of Vanitas",
+      "id_anilist": [
+        131646
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll",
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "03/07/2021",
+      "estudio": [
+        "Bones"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 258,
+      "titulo_referencia": "The Daily Life of a Middle-Aged Online Shopper in Another World",
+      "id_anilist": [
+        180292
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [
+        "isekai",
+        "slice of life",
+        "fantasia",
+        "romance",
+        "ecchi",
+        "harém",
+        "comédia"
+      ],
+      "sinopse": "Kenichi, no auge de seus trinta e muitos anos, é magicamente teletransportado para outro mundo. Logo após isso, ele descobre que possui a capacidade de usar a Shopee por telepatia e comprar itens de seu mundo sem precisar pagar frete ou imposto (gritos de inveja). Com esse poder, Kenichi decide se tornar um mercador e... ter um harém, é óbvio.",
+      "recomendacao": "Baixa prioridade",
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/10/2024",
+      "estudio": [
+        "Studio Comet"
+      ],
+      "classificacao_indicativa": 16,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 259,
+      "titulo_referencia": "The Daily Life of the Immortal King",
+      "id_anilist": [
+        114121
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll",
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "31/01/2020",
+      "estudio": [
+        "Haoliners Animation League"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 260,
+      "titulo_referencia": "The Day I Became a God",
+      "id_anilist": [
+        118419
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "11/10/2020",
+      "estudio": [
+        "P.A. Works"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 261,
+      "titulo_referencia": "The Devil is a Part-Timer!",
+      "id_anilist": [
+        15809
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "04/04/2013",
+      "estudio": [
+        "White Fox"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 262,
+      "titulo_referencia": "The Disastrous Life of Saiki K.",
+      "id_anilist": [
+        21804
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "04/07/2016",
+      "estudio": [
+        "J.C.Staff"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 263,
+      "titulo_referencia": "The Dreaming Boy is a Realist",
+      "id_anilist": [
+        157397
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "05/07/2023",
+      "estudio": [
+        "Project No.9"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 264,
+      "titulo_referencia": "The Duke of Death and His Maid",
+      "id_anilist": [
+        129277
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "04/07/2021",
+      "estudio": [
+        "J.C.Staff"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 265,
+      "titulo_referencia": "The Elusive Samurai",
+      "id_anilist": [
+        162896
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "06/07/2024",
+      "estudio": [
+        "C2C"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 266,
+      "titulo_referencia": "The Eminence in Shadow",
+      "id_anilist": [
+        130298
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "05/10/2022",
+      "estudio": [
+        "Nexus"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 267,
+      "titulo_referencia": "The Familiar of Zero",
+      "id_anilist": [
+        1195
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "03/07/2006",
+      "estudio": [
+        "J.C.Staff"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 268,
+      "titulo_referencia": "The Fated Magical Princess: Who Made Me a Princess",
+      "id_anilist": [
+        165530
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "04/10/2025",
+      "estudio": [
+        "Synergy SP"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 269,
+      "titulo_referencia": "The Foolish Angel Dances with the Devil",
+      "id_anilist": [
+        164244
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "10/01/2024",
+      "estudio": [
+        "ENGI"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 270,
+      "titulo_referencia": "The Fruit of Grisaia",
+      "id_anilist": [
+        17729
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "05/10/2014",
+      "estudio": [
+        "8bit"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 271,
+      "titulo_referencia": "The Future Diary",
+      "id_anilist": [
+        10620
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll",
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "09/10/2011",
+      "estudio": [
+        "asread."
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 272,
+      "titulo_referencia": "The Girl I Like Forgot Her Glasses",
+      "id_anilist": [
+        160188
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "02/07/2023",
+      "estudio": [
+        "Geek Toys"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 273,
+      "titulo_referencia": "The God of High School",
+      "id_anilist": [
+        116006
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "06/07/2020",
+      "estudio": [
+        "MAPPA"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 274,
+      "titulo_referencia": "The Great Jahy Will Not Be Defeated!",
+      "id_anilist": [
+        132456
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "30/07/2021",
+      "estudio": [
+        "Silver Link"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 275,
+      "titulo_referencia": "The Klutzy Class Monitor and the Girl with the Short Skirt",
+      "id_anilist": [
+        189987
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "06/07/2025",
+      "estudio": [
+        "Quad"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 276,
+      "titulo_referencia": "The Maid I Hired Recently is Mysterious",
+      "id_anilist": [
+        149326
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "08/07/2022",
+      "estudio": [
+        "Nomad"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 277,
+      "titulo_referencia": "The Most Notorious \"Talker\" Runs the World's Greatest Clan",
+      "id_anilist": [
+        177104
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "11/04/2024",
+      "estudio": [
+        "HORNETS"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 278,
+      "titulo_referencia": "The Ones Within",
+      "id_anilist": [
+        102926
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/07/2019",
+      "estudio": [
+        "Wolfsbane"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 279,
+      "titulo_referencia": "The Pet Girl of Sakurasou",
+      "id_anilist": [
+        13759
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "09/10/2012",
+      "estudio": [
+        "J.C.Staff"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 280,
+      "titulo_referencia": "The Promised Neverland",
+      "id_anilist": [
+        101759
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "11/01/2019",
+      "estudio": [
+        "CloverWorks"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 281,
+      "titulo_referencia": "The Quintessential Quintuplets",
+      "id_anilist": [
+        103572,
+        109261,
+        131520
+      ],
+      "dublagem": "dublado",
+      "filmes": 3,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll",
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "11/01/2019",
+      "estudio": [
+        "Bibury Animation Studios"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 282,
+      "titulo_referencia": "The Red Ranger Becomes an Adventurer in Another World",
+      "id_anilist": [
+        180052
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/04/2024",
+      "estudio": [
+        "Telecom Animation Film"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 283,
+      "titulo_referencia": "The Reincarnation of the Strongest Exorcist in Another World",
+      "id_anilist": [
+        144553
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "11/01/2023",
+      "estudio": [
+        "Lapin Track"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 284,
+      "titulo_referencia": "The Rising of the Shield Hero",
+      "id_anilist": [
+        99263
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "09/01/2019",
+      "estudio": [
+        "Kinema Citrus"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 285,
+      "titulo_referencia": "The Ryuo's Work is Never Done!",
+      "id_anilist": [
+        99507
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "08/01/2018",
+      "estudio": [
+        "Project No.9"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 286,
+      "titulo_referencia": "The Seven Deadly Sins",
+      "id_anilist": [
+        20789
+      ],
+      "dublagem": "dublado",
+      "filmes": 5,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "05/10/2014",
+      "estudio": [
+        "A-1 Pictures",
+        "Studio Deen"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 287,
+      "titulo_referencia": "The Silver Guardian",
+      "id_anilist": [
+        21662,
+        99148
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/01/2017",
+      "estudio": [
+        "Haoliners Animation League"
+      ],
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 288,
+      "titulo_referencia": "The Way of the Househusband",
+      "id_anilist": [
+        125426
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "08/04/2021",
+      "estudio": [
+        "J.C.Staff"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 289,
+      "titulo_referencia": "The Wrong Way to Use Healing Magic",
+      "id_anilist": [
+        137908
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "10/01/2024",
+      "estudio": [
+        "Studio Comet"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 290,
+      "titulo_referencia": "There was a Cute Girl in the Hero’s Party, so I Tried Confessing to Her",
+      "id_anilist": [
+        195515
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "04/01/2025",
+      "estudio": [
+        "Yokohama Animation Lab"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 291,
+      "titulo_referencia": "This Art Club Has a Problem!",
+      "id_anilist": [
+        21457
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "08/07/2016",
+      "estudio": [
+        "feel."
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 292,
+      "titulo_referencia": "To Be Hero X",
+      "id_anilist": [
+        156092
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "06/04/2025",
+      "estudio": [
+        "Kamikaze Douga"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 293,
+      "titulo_referencia": "To Love Ru",
+      "id_anilist": [
+        3455
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "04/04/2008",
+      "estudio": [
+        "Xebec"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 294,
+      "titulo_referencia": "To Your Eternity",
+      "id_anilist": [
+        114535
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "12/04/2021",
+      "estudio": [
+        "Brain's Base"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 295,
+      "titulo_referencia": "Today's Menu for the Emiya Family",
+      "id_anilist": [
+        100855
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "25/01/2018",
+      "estudio": [
+        "ufotable"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 296,
+      "titulo_referencia": "Tojima Wants to Be a Kamen Rider",
+      "id_anilist": [
+        187464
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": null,
+      "estudio": null,
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
       "id": 297,
       "titulo_referencia": "Tokidoki Bosotto Rossiya-go de Dereru Tonari no Alya-san Season 2",
       "id_anilist": [
@@ -5309,7 +9359,7 @@
         "meia-irmã é incesto?",
         "slice of life"
       ],
-      "sinopse": "Seirei Academy é uma das escola mais prestigiadas do Japão, onde só os melhores (e mais ricos) estudantes podem ter acesso. E entre esses alunos está Alya, a maior estrela da escola: inteligênte, elegante, russa, diciplinada e acima de tudo, cabelo colorido (literalmente um pokemon shiny). Só que existe uma coisa que capaz de abalar sua elegante rotina: um misterioso e preguiçoso colega que se senta ao seu lado, que por mais que ela tente discipliná-lo ou chamar sua atenção, ele simplesmente parece não se importar com sua presença ou fama, e algo que havia começado apenas por puro incomodo acaba se tornando uma obsessão e interesse pelo rapaz. Porém a frustração da garota acaba fazendo com que ela desabafe em voz alta e em russo, afinal quem é que saberia russo? ...Sim... ele mesmo.",
+      "sinopse": "Seirei Academy é uma das escolas mais prestigiadas do Japão, onde só os melhores (e mais ricos) estudantes têm acesso. E entre esses alunos está Alya, a maior estrela da escola: inteligente, elegante, russa, disciplinada e, acima de tudo, de cabelo colorido (literalmente um Pokémon shiny). Só que existe uma coisa capaz de abalar sua elegante rotina: um misterioso e preguiçoso colega que se senta ao seu lado e que, por mais que ela tente discipliná-lo ou chamar sua atenção, simplesmente parece não se importar com sua presença ou fama. E algo que havia começado apenas por puro incômodo acaba se tornando uma obsessão e um interesse pelo rapaz. Porém, a frustração da garota acaba fazendo com que ela desabafe em voz alta e em russo, afinal, quem é que saberia russo? ...Sim... ele mesmo.",
       "recomendacao": "Média prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -5324,6 +9374,951 @@
       "manual_capa": null,
       "manual_episodios": null,
       "manual_status": "Incompleto"
+    },
+    {
+      "id": 298,
+      "titulo_referencia": "Tokyo Ghoul",
+      "id_anilist": [
+        20605
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll",
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "04/07/2014",
+      "estudio": [
+        "Pierrot"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 299,
+      "titulo_referencia": "Tokyo Revengers",
+      "id_anilist": [
+        120120
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "11/04/2021",
+      "estudio": [
+        "LIDENFILMS"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 300,
+      "titulo_referencia": "Tomo-chan Is a Girl!",
+      "id_anilist": [
+        151806
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "05/01/2023",
+      "estudio": [
+        "Lay-duce"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 301,
+      "titulo_referencia": "TONIKAWA: Over The Moon For You",
+      "id_anilist": [
+        116267
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "03/10/2020",
+      "estudio": [
+        "Ezo'la"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 302,
+      "titulo_referencia": "Toradora!",
+      "id_anilist": [
+        4224
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "02/10/2008",
+      "estudio": [
+        "J.C.Staff"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 303,
+      "titulo_referencia": "TOUGEN ANKI",
+      "id_anilist": [
+        177474
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "05/07/2025",
+      "estudio": [
+        "Doga Kobo"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 304,
+      "titulo_referencia": "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs",
+      "id_anilist": [
+        142074
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "04/04/2022",
+      "estudio": [
+        "Encourage Films"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 305,
+      "titulo_referencia": "Trigun",
+      "id_anilist": [
+        6
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "02/04/1998",
+      "estudio": [
+        "Madhouse"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 306,
+      "titulo_referencia": "TRIGUN STAMPEDE",
+      "id_anilist": [
+        151040
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/01/2023",
+      "estudio": [
+        "Orange"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 307,
+      "titulo_referencia": "TSUKIMICHI -Moonlit Fantasy-",
+      "id_anilist": [
+        125206
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/07/2021",
+      "estudio": [
+        "C2C"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 308,
+      "titulo_referencia": "Tsuredure Children",
+      "id_anilist": [
+        98291
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "04/07/2017",
+      "estudio": [
+        "Comix Wave Films"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 309,
+      "titulo_referencia": "Ultramarine Magmell",
+      "id_anilist": [
+        101597
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/04/2019",
+      "estudio": [
+        "Pierrot"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 310,
+      "titulo_referencia": "Uncle from Another World",
+      "id_anilist": [
+        135806
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "06/07/2022",
+      "estudio": [
+        "AtelierPontdarc"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 311,
+      "titulo_referencia": "Undead Unluck",
+      "id_anilist": [
+        154116
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Disney+",
+        "Hulu"
+      ],
+      "ordem": null,
+      "data_lancamento": "06/10/2023",
+      "estudio": [
+        "David Production"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 312,
+      "titulo_referencia": "Uzaki-chan Wants to Hang Out!",
+      "id_anilist": [
+        115113
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "10/07/2020",
+      "estudio": [
+        "ENGI"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 313,
+      "titulo_referencia": "Uzumaki",
+      "id_anilist": [
+        111314
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "HBO Max"
+      ],
+      "ordem": null,
+      "data_lancamento": "29/09/2024",
+      "estudio": [
+        "Drive"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 314,
+      "titulo_referencia": "Villainess Level 99: I May Be the Hidden Boss but I'm Not the Demon Lord",
+      "id_anilist": [
+        163076
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [
+        "isekai",
+        "fantasia",
+        "comédia",
+        "magia",
+        "romance",
+        "fem-protag"
+      ],
+      "sinopse": "Uma universitária japonesa repentinamente acorda dentro de um jogo otome (date simulator pra garotas), porém como a vilã destinada a um final trágico. Com isso em mente, ela busca se fortalecer melhorando sua magia. Porém, sua paranoia a leva longe demais.",
+      "recomendacao": "Média prioridade",
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "03/01/2024",
+      "estudio": [
+        "Nippon Animation"
+      ],
+      "classificacao_indicativa": 10,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 315,
+      "titulo_referencia": "Vinland Saga",
+      "id_anilist": [
+        101348
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Netflix",
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "08/07/2019",
+      "estudio": [
+        "WIT Studio"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 316,
+      "titulo_referencia": "Viral Hit",
+      "id_anilist": [
+        174653
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "05/07/2024",
+      "estudio": [
+        "Lerche"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 317,
+      "titulo_referencia": "We Never Learn: BOKUBEN",
+      "id_anilist": [
+        103900
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [
+        "comédia romântica",
+        "ecchi",
+        "harém",
+        "educativo"
+      ],
+      "sinopse": "Nariyuki é um jovem e exemplar estudante do ensino médio cujo objetivo é conseguir uma recomendação para uma faculdade renomada. E, devido a seus esforços, Nariyuki finalmente é reconhecido e escolhido para uma proposta: atuar como tutor particular para ajudar estudantes prodígios, uma tarefa que deveria ser fácil, mas que se revela um enorme desafio, levando em conta que as “prodígios” preferem atuar em áreas que contrapõem completamente seus talentos. Agora cabe a esse jovem professor lidar com a inconveniência de suas alunas enquanto desvia de suas investidas amorosas (e sim, são todas mulheres).",
+      "recomendacao": "Média prioridade",
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/04/2019",
+      "estudio": [
+        "Arvo Animation",
+        "Studio Silver"
+      ],
+      "classificacao_indicativa": 14,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 318,
+      "titulo_referencia": "Welcome to Demon School! Iruma-kun",
+      "id_anilist": [
+        107693
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "05/10/2019",
+      "estudio": [
+        "Bandai Namco Pictures"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 319,
+      "titulo_referencia": "When Supernatural Battles Became Commonplace",
+      "id_anilist": [
+        20646
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "07/10/2014",
+      "estudio": [
+        "Trigger"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 320,
+      "titulo_referencia": "When They Cry",
+      "id_anilist": [
+        934
+      ],
+      "dublagem": "não dublado",
+      "filmes": null,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "04/04/2006",
+      "estudio": [
+        "Studio Deen"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 321,
+      "titulo_referencia": "When Will Ayumu Make His Move?",
+      "id_anilist": [
+        128223
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "03/07/2022",
+      "estudio": [
+        "Doga Kobo"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 322,
+      "titulo_referencia": "WIND BREAKER",
+      "id_anilist": [
+        163270
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "04/04/2024",
+      "estudio": [
+        "CloverWorks"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 323,
+      "titulo_referencia": "Wise Man’s Grandchild",
+      "id_anilist": [
+        100112
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "10/04/2019",
+      "estudio": [
+        "Studio Deen"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 324,
+      "titulo_referencia": "Wistoria: Wand and Sword",
+      "id_anilist": [
+        174576
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "10/07/2024",
+      "estudio": [
+        "Ezo'la"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 325,
+      "titulo_referencia": "WITCH WATCH",
+      "id_anilist": [
+        180367
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Netflix"
+      ],
+      "ordem": null,
+      "data_lancamento": "05/04/2025",
+      "estudio": [
+        "Toei Animation"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 326,
+      "titulo_referencia": "World Trigger",
+      "id_anilist": [
+        20729
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "05/10/2014",
+      "estudio": [
+        "Toei Animation"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 327,
+      "titulo_referencia": "Ya Boy Kongming!",
+      "id_anilist": [
+        141774
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "05/04/2022",
+      "estudio": [
+        "LIDENFILMS"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 328,
+      "titulo_referencia": "Yakuza Fiancé: Raise wa Tanin ga Ii",
+      "id_anilist": [
+        170468
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "06/10/2024",
+      "estudio": [
+        "Madhouse"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 329,
+      "titulo_referencia": "Yamada and the Seven Witches",
+      "id_anilist": [
+        20966
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "12/04/2015",
+      "estudio": [
+        "LIDENFILMS"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 330,
+      "titulo_referencia": "Yao Jing Zhong Zhi Shou Ce",
+      "id_anilist": [],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [
+        "isekai",
+        "fantasia",
+        "harém",
+        "romance",
+        "aventura",
+        "ecchi"
+      ],
+      "sinopse": "Yuan Ding é subitamente teletransportado para um mundo de fantasia. Lá, ele decide se tornar um colecionador de espíritos de aparência convenientemente atraente.",
+      "recomendacao": "Chinês",
+      "onde_ver": [],
+      "ordem": null,
+      "data_lancamento": "17/01/2020",
+      "estudio": [
+        "Big Firebird Culture"
+      ],
+      "classificacao_indicativa": 14,
+      "manual_titulo": "Yao Jing Zhong Zhi Shou Ce",
+      "manual_capa": "imagens_manuais/Yao Jing Zhong Zhi Shou Ce.jpg",
+      "manual_episodios": 14,
+      "manual_status": "Finalizado"
+    },
+    {
+      "id": 331,
+      "titulo_referencia": "You and I Are Polar Opposites",
+      "id_anilist": [
+        184951
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "08/01/2025",
+      "estudio": [
+        "Quad"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 332,
+      "titulo_referencia": "Yuuna and the Haunted Hot Springs",
+      "id_anilist": [
+        100483
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "14/07/2018",
+      "estudio": [
+        "Xebec"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 333,
+      "titulo_referencia": "Zom 100: Bucket List of the Dead",
+      "id_anilist": [
+        159831
+      ],
+      "dublagem": "dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Netflix",
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "09/07/2023",
+      "estudio": [
+        "Bug Films"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
+    {
+      "id": 334,
+      "titulo_referencia": "ZOMBIE LAND SAGA",
+      "id_anilist": [
+        103871
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [],
+      "sinopse": null,
+      "recomendacao": null,
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "04/10/2018",
+      "estudio": [
+        "MAPPA"
+      ],
+      "classificacao_indicativa": null,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
     }
   ]
 }
